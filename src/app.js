@@ -2,7 +2,7 @@
 
 function login(username, password) {
     if (username === "admin" && password === "123") {
-        console.log("Login berhasil");
+        console.log("Login berhasil user");
     } else {
         console.log("Login gagal");
     }
