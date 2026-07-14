@@ -1,3 +1,4 @@
+
 function login(username, password) {
     if (username === "admin" && password === "123") {
         console.log("Login berhasil");
@@ -7,3 +8,21 @@ function login(username, password) {
 }
 
 login("admin", "123");  
+=======
+let tugas = [];
+
+function tambahTugas(nama) {
+    tugas.push(nama);
+}
+
+function lihatTugas() {
+    console.log(tugas);
+}
+
+function hapusTugas(index) {
+    tugas.splice(index, 1);
+}
+
+tambahTugas("Belajar Git");
+lihatTugas();
+>>>>>>> feature-crud
