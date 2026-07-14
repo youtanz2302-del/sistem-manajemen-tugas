@@ -3,6 +3,8 @@
 function login(username, password) {
     if (username === "admin" && password === "123") {
         console.log("Login berhasil user");
+        console.log("Login sukses");
+feature-login
     } else {
         console.log("Login gagal");
     }
